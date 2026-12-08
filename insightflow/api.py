@@ -4,7 +4,7 @@ from typing import Any, Literal
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 from insightflow import __version__
-from insightflow.answer import answer_question
+from insightflow.retail_app import app as retail_app
 from insightflow.config import DATABASE_PATH
 
 app = FastAPI(
@@ -12,6 +12,14 @@ app = FastAPI(
     description="Intelligent Question Answering over E-Commerce SQLite Database and Documentation RAG",
     version=__version__,
 )
+
+
+app.include_router(retail_app.router)
+
+
+def answer_question(*args, **kwargs):
+    from insightflow.answer import answer_question as implementation
+    return implementation(*args, **kwargs)
 
 
 class AskRequest(BaseModel):

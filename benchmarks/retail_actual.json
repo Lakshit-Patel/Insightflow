@@ -1,0 +1,393 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "samples_ms": [
+    3132.67,
+    3278.54,
+    3474.58,
+    3455.89,
+    3944.72
+  ],
+  "median_ms": 3455.89,
+  "row_counts": {
+    "orders": 99441,
+    "order_items": 112650,
+    "customers": 99441,
+    "products": 32951,
+    "sellers": 3095,
+    "order_payments": 103886,
+    "order_reviews": 99224,
+    "geolocation": 1000163,
+    "product_category_name_translation": 71
+  },
+  "reference_gmv": 13221498.11,
+  "metrics": {
+    "kpis": {
+      "orders": 99441,
+      "customers": 96096,
+      "delivered": 96478,
+      "canceled": 625,
+      "late": 7826,
+      "delivery_observed": 96470,
+      "gmv": 13221498.11,
+      "items": 110197,
+      "products": 32216,
+      "sellers": 2970,
+      "freight": 2198275.64,
+      "aov": 137.04,
+      "late_rate": 8.11,
+      "cancel_rate": 0.63
+    },
+    "monthly": [
+      {
+        "month": "2016-09",
+        "gmv": 134.97,
+        "orders": 1
+      },
+      {
+        "month": "2016-10",
+        "gmv": 40325.11,
+        "orders": 265
+      },
+      {
+        "month": "2016-12",
+        "gmv": 10.9,
+        "orders": 1
+      },
+      {
+        "month": "2017-01",
+        "gmv": 111798.36,
+        "orders": 750
+      },
+      {
+        "month": "2017-02",
+        "gmv": 234223.4,
+        "orders": 1653
+      },
+      {
+        "month": "2017-03",
+        "gmv": 359198.85,
+        "orders": 2546
+      },
+      {
+        "month": "2017-04",
+        "gmv": 340669.68,
+        "orders": 2303
+      },
+      {
+        "month": "2017-05",
+        "gmv": 489338.25,
+        "orders": 3546
+      },
+      {
+        "month": "2017-06",
+        "gmv": 421923.37,
+        "orders": 3135
+      },
+      {
+        "month": "2017-07",
+        "gmv": 481604.52,
+        "orders": 3872
+      },
+      {
+        "month": "2017-08",
+        "gmv": 554699.7,
+        "orders": 4193
+      },
+      {
+        "month": "2017-09",
+        "gmv": 607399.67,
+        "orders": 4150
+      },
+      {
+        "month": "2017-10",
+        "gmv": 648247.65,
+        "orders": 4478
+      },
+      {
+        "month": "2017-11",
+        "gmv": 987765.37,
+        "orders": 7289
+      },
+      {
+        "month": "2017-12",
+        "gmv": 726033.19,
+        "orders": 5513
+      },
+      {
+        "month": "2018-01",
+        "gmv": 924645.0,
+        "orders": 7069
+      },
+      {
+        "month": "2018-02",
+        "gmv": 826437.13,
+        "orders": 6555
+      },
+      {
+        "month": "2018-03",
+        "gmv": 953356.25,
+        "orders": 7003
+      },
+      {
+        "month": "2018-04",
+        "gmv": 973534.09,
+        "orders": 6798
+      },
+      {
+        "month": "2018-05",
+        "gmv": 977544.69,
+        "orders": 6749
+      },
+      {
+        "month": "2018-06",
+        "gmv": 856077.86,
+        "orders": 6099
+      },
+      {
+        "month": "2018-07",
+        "gmv": 867953.46,
+        "orders": 6159
+      },
+      {
+        "month": "2018-08",
+        "gmv": 838576.64,
+        "orders": 6351
+      }
+    ],
+    "categories": [
+      {
+        "category": "health_beauty",
+        "gmv": 1233131.72,
+        "items": 9465
+      },
+      {
+        "category": "watches_gifts",
+        "gmv": 1166176.98,
+        "items": 5859
+      },
+      {
+        "category": "bed_bath_table",
+        "gmv": 1023434.76,
+        "items": 10953
+      },
+      {
+        "category": "sports_leisure",
+        "gmv": 954852.55,
+        "items": 8431
+      },
+      {
+        "category": "computers_accessories",
+        "gmv": 888724.61,
+        "items": 7644
+      },
+      {
+        "category": "furniture_decor",
+        "gmv": 711927.69,
+        "items": 8160
+      },
+      {
+        "category": "housewares",
+        "gmv": 615628.69,
+        "items": 6795
+      },
+      {
+        "category": "cool_stuff",
+        "gmv": 610204.1,
+        "items": 3718
+      },
+      {
+        "category": "auto",
+        "gmv": 578966.65,
+        "items": 4140
+      },
+      {
+        "category": "toys",
+        "gmv": 471286.48,
+        "items": 4030
+      }
+    ],
+    "states": [
+      {
+        "state": "SP",
+        "orders": 41746,
+        "delivered": 40501,
+        "canceled": 327
+      },
+      {
+        "state": "RJ",
+        "orders": 12852,
+        "delivered": 12350,
+        "canceled": 86
+      },
+      {
+        "state": "MG",
+        "orders": 11635,
+        "delivered": 11354,
+        "canceled": 64
+      },
+      {
+        "state": "RS",
+        "orders": 5466,
+        "delivered": 5345,
+        "canceled": 25
+      },
+      {
+        "state": "PR",
+        "orders": 5045,
+        "delivered": 4923,
+        "canceled": 22
+      },
+      {
+        "state": "SC",
+        "orders": 3637,
+        "delivered": 3546,
+        "canceled": 19
+      },
+      {
+        "state": "BA",
+        "orders": 3380,
+        "delivered": 3256,
+        "canceled": 16
+      },
+      {
+        "state": "DF",
+        "orders": 2140,
+        "delivered": 2080,
+        "canceled": 7
+      },
+      {
+        "state": "ES",
+        "orders": 2033,
+        "delivered": 1995,
+        "canceled": 9
+      },
+      {
+        "state": "GO",
+        "orders": 2020,
+        "delivered": 1957,
+        "canceled": 13
+      },
+      {
+        "state": "PE",
+        "orders": 1652,
+        "delivered": 1593,
+        "canceled": 5
+      },
+      {
+        "state": "CE",
+        "orders": 1336,
+        "delivered": 1279,
+        "canceled": 7
+      },
+      {
+        "state": "PA",
+        "orders": 975,
+        "delivered": 946,
+        "canceled": 4
+      },
+      {
+        "state": "MT",
+        "orders": 907,
+        "delivered": 886,
+        "canceled": 2
+      },
+      {
+        "state": "MA",
+        "orders": 747,
+        "delivered": 717,
+        "canceled": 4
+      },
+      {
+        "state": "MS",
+        "orders": 715,
+        "delivered": 701,
+        "canceled": 2
+      },
+      {
+        "state": "PB",
+        "orders": 536,
+        "delivered": 517,
+        "canceled": 2
+      },
+      {
+        "state": "PI",
+        "orders": 495,
+        "delivered": 476,
+        "canceled": 4
+      },
+      {
+        "state": "RN",
+        "orders": 485,
+        "delivered": 474,
+        "canceled": 0
+      },
+      {
+        "state": "AL",
+        "orders": 413,
+        "delivered": 397,
+        "canceled": 1
+      },
+      {
+        "state": "SE",
+        "orders": 350,
+        "delivered": 335,
+        "canceled": 1
+      },
+      {
+        "state": "TO",
+        "orders": 280,
+        "delivered": 274,
+        "canceled": 1
+      },
+      {
+        "state": "RO",
+        "orders": 253,
+        "delivered": 243,
+        "canceled": 3
+      },
+      {
+        "state": "AM",
+        "orders": 148,
+        "delivered": 145,
+        "canceled": 0
+      },
+      {
+        "state": "AC",
+        "orders": 81,
+        "delivered": 80,
+        "canceled": 0
+      },
+      {
+        "state": "AP",
+        "orders": 68,
+        "delivered": 67,
+        "canceled": 0
+      },
+      {
+        "state": "RR",
+        "orders": 46,
+        "delivered": 41,
+        "canceled": 1
+      }
+    ],
+    "quality": {
+      "orders": 99441,
+      "duplicate_order_ids": 0,
+      "missing_customer": 0,
+      "missing_delivery": 8,
+      "missing_estimate": 0
+    },
+    "insights": [
+      "Top category: health_beauty contributes 9.3% of delivered merchandise value. Investigate assortment concentration.",
+      "8.11% of delivered orders with both timestamps arrived late (7826 orders). Investigate fulfilment bottlenecks.",
+      "0.63% of scoped orders were canceled. Review cancellation reasons before taking action."
+    ],
+    "filters": {
+      "start": "2016-01-01",
+      "end_exclusive": "2019-01-01",
+      "state": ""
+    },
+    "source": "Olist Brazilian e-commerce; BRL; historical transaction data"
+  }
+}

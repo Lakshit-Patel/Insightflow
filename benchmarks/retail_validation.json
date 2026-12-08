@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "check": "orders duplicate/null primary IDs",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "customers duplicate/null primary IDs",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "products duplicate/null primary IDs",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "sellers duplicate/null primary IDs",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "product_category_name_translation duplicate/null primary IDs",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "orphan order items",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "orphan item products",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "negative/null item prices",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "duplicate item keys",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "all orders",
+      "observed": 99441,
+      "expected": 99441,
+      "pass_": true
+    },
+    {
+      "check": "all delivered",
+      "observed": 96478,
+      "expected": 96478,
+      "pass_": true
+    },
+    {
+      "check": "all canceled",
+      "observed": 625,
+      "expected": 625,
+      "pass_": true
+    },
+    {
+      "check": "all customers",
+      "observed": 96096,
+      "expected": 96096,
+      "pass_": true
+    },
+    {
+      "check": "all gmv",
+      "observed": 13221498.11,
+      "expected": 13221498.11,
+      "pass_": true
+    },
+    {
+      "check": "SP orders",
+      "observed": 41746,
+      "expected": 41746,
+      "pass_": true
+    },
+    {
+      "check": "SP delivered",
+      "observed": 40501,
+      "expected": 40501,
+      "pass_": true
+    },
+    {
+      "check": "SP canceled",
+      "observed": 327,
+      "expected": 327,
+      "pass_": true
+    },
+    {
+      "check": "SP customers",
+      "observed": 40302,
+      "expected": 40302,
+      "pass_": true
+    },
+    {
+      "check": "SP gmv",
+      "observed": 5067633.16,
+      "expected": 5067633.16,
+      "pass_": true
+    },
+    {
+      "check": "RJ orders",
+      "observed": 12852,
+      "expected": 12852,
+      "pass_": true
+    },
+    {
+      "check": "RJ delivered",
+      "observed": 12350,
+      "expected": 12350,
+      "pass_": true
+    },
+    {
+      "check": "RJ canceled",
+      "observed": 86,
+      "expected": 86,
+      "pass_": true
+    },
+    {
+      "check": "RJ customers",
+      "observed": 12384,
+      "expected": 12384,
+      "pass_": true
+    },
+    {
+      "check": "RJ gmv",
+      "observed": 1759651.13,
+      "expected": 1759651.13,
+      "pass_": true
+    }
+  ],
+  "passed": 24,
+  "total": 24
+}

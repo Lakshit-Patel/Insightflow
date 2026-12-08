@@ -1,0 +1,13 @@
+{
+  "status": "not yet run",
+  "notice": "Evaluation run has not yet been executed with live GEMINI_API_KEY. To run: set GEMINI_API_KEY in .env and run 'python -m eval.runner'.",
+  "summary": {
+    "total_questions": 30,
+    "routing_accuracy": null,
+    "sql_validity_rate": null,
+    "data_answer_correctness": null,
+    "retrieval_hit_rate": null,
+    "citation_validity": null
+  },
+  "details": []
+}

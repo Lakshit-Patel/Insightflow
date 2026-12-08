@@ -176,3 +176,7 @@ Insight/
    - When documentation is missing or a query yields zero rows, the synthesizer is constrained to state that evidence does not support an answer rather than guessing plausible answers.
 4. **Token Context & Free-Tier Quota**:
    - Schema prompts and rows previews are deliberately truncated to the first 50 rows. High query volumes against Gemini free-tier endpoints may encounter rate limits, which are mitigated by `retry_with_backoff` and embedding caching.
+
+
+## Retail dashboard prototype
+Run `python -m uvicorn insightflow.api:app --host 127.0.0.1 --port 8000` and open http://127.0.0.1:8000. See [demo and benchmarks](docs/RETAIL_DEMO.md).

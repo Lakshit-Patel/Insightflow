@@ -2,7 +2,7 @@ name: InsightFlow CI
 
 on:
   push:
-    branches: [ master, main ]
+    branches: [ master, main, feature/insightflow-prototype ]
   pull_request:
     branches: [ master, main ]
 
@@ -23,6 +23,12 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+
+      - name: Load Olist dataset
+        run: python load_data.py
+
+      - name: Validate retail metrics
+        run: python -m benchmarks.validate_retail
 
       - name: Run unit tests with pytest (Mocked LLM, Zero Network)
         run: |

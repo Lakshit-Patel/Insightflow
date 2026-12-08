@@ -7,3 +7,6 @@ Benchmark: `python -m benchmarks.retail_benchmark`. Five sequential end-to-end S
 
 Integrated server: `python -m uvicorn insightflow.api:app --host 127.0.0.1 --port 8000`. The dashboard is at /, API docs at /docs, and optional Gemini question answering at /ask. No Gemini key required for retail analytics. The standalone server only serves retail analytics.
 Run all new tests with `python -m unittest discover -s tests -p "test_retail*.py" -v`. Browser smoke test could not run in the cloud environment because the Chromium executable was unavailable; HTTP endpoints and JavaScript syntax were checked.
+
+Independent validation: `python -m benchmarks.validate_retail`. The supplied database passed all 24 checks, including primary-key uniqueness, item referential integrity, nonnegative prices, and independent SQL reconciliation of five KPIs across all customers, São Paulo and Rio de Janeiro.
+The ingestion test uses a deliberately tiny synthetic nine-CSV fixture to verify the loader-to-dashboard workflow; it is not the source of the real Olist metrics.

@@ -10,3 +10,22 @@ Run all new tests with `python -m unittest discover -s tests -p "test_retail*.py
 
 Independent validation: `python -m benchmarks.validate_retail`. The supplied database passed all 24 checks, including primary-key uniqueness, item referential integrity, nonnegative prices, and independent SQL reconciliation of five KPIs across all customers, São Paulo and Rio de Janeiro.
 The ingestion test uses a deliberately tiny synthetic nine-CSV fixture to verify the loader-to-dashboard workflow; it is not the source of the real Olist metrics.
+
+## Five-minute showcase
+1. Open the dashboard with all states and the full historical date range. Explain that the underlying dataset is historical Brazilian marketplace transactions, not live ShelfRadar data.
+2. Show 99,441 orders, R$13,221,498.11 delivered item GMV and R$137.04 average delivered order value. These were computed from the provided SQLite database.
+3. Filter to São Paulo, then Rio de Janeiro. Explain how regional demand and delivery reliability can guide prioritization. Reset the filters before discussing whole-dataset figures.
+4. Review category and seller rankings, monthly trends, delivery performance and quality checks. Distinguish a descriptive signal from a causal recommendation.
+5. Open /docs and demonstrate the parameterized SQL-backed retail endpoint. The optional natural-language assistant requires a configured Gemini account; do not claim live AI accuracy without evaluation.
+
+## Verification before presenting
+Run these commands from the repository root:
+```sh
+python -m pip install -r requirements.txt
+python load_data.py
+python -m unittest discover -s tests -p "test_retail*.py" -v
+python -m benchmarks.validate_retail
+python -m uvicorn insightflow.api:app --host 127.0.0.1 --port 8000
+```
+If the existing database is already present, skip the loader unless rebuilding is desired.
+In a local browser, confirm the initial dashboard renders, SP/RJ filters update the metrics, resetting filters restores totals, and the layout is readable at presentation size. Do not use the AI form without an authorized API key.

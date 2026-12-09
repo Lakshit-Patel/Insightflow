@@ -115,15 +115,17 @@ The evaluation suite evaluates 30 calibrated test questions across 5 empirical m
 4. **Retrieval Hit Rate**: Presence of the expected documentation chunk in top-$k$ retrieved chunks.
 5. **Citation Validity**: Verification that all citations in the answer correspond to actual retrieved chunk IDs.
 
-| Metric | Target Metric | Measured Result |
+| Metric | Target | Measured result (9 Dec 2026) |
 | :--- | :--- | :--- |
-| **Routing Accuracy** | $\ge 90\%$ | **not yet run** *(requires `GEMINI_API_KEY` in `.env`)* |
-| **SQL Validity Rate** | $\ge 95\%$ | **not yet run** |
-| **Data Answer Correctness** | $\ge 85\%$ | **not yet run** |
-| **Retrieval Hit Rate (Top-3)** | $\ge 80\%$ | **not yet run** |
-| **Citation Validity** | $100\%$ | **not yet run** |
+| Routing Accuracy | 90% | **100% (30/30)** |
+| SQL Validity Rate | 95% | **100% (20/20)** |
+| Data Answer Correctness | 85% | **90% (18/20)** |
+| Retrieval Hit Rate (Top-3) | 80% | **100% (15/15)** |
+| Citation Validity | 100% | **86.7% (13/15)** |
 
-> **Note on Evaluation Results**: Per project guidelines, results are strictly empirical and never fabricated or simulated. To populate real benchmark metrics, configure your `GEMINI_API_KEY` in `.env` and execute `python -m eval.runner`. The results will be automatically written to `eval/results.json`.
+Measured with `gemini-3.5-flash-lite` and `gemini-embedding-001` after populating the documentation corpus. This is a 30-question development benchmark, not a held-out evaluation or a measure of overall answer accuracy. Citation validity checks retrieved chunk IDs, not factual entailment. Full per-question output: [eval/results.json](eval/results.json).
+
+To reproduce, set `GEMINI_API_KEY` and `GEMINI_EMBEDDING_MODEL=gemini-embedding-001` in your local `.env` and run `python -m eval.runner`. The recorded run used a 5-second pause before API calls to manage rate limits.
 
 ---
 

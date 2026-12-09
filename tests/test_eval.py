@@ -1,6 +1,8 @@
 """Unit tests for the evaluation harness (all mocked, zero network)."""
 
 import json
+import sqlite3
+from functools import partial
 from unittest.mock import MagicMock, patch
 import pytest
 from eval.runner import (
@@ -11,10 +13,24 @@ from eval.runner import (
 )
 
 
-def test_run_reference_sql():
-    res = run_reference_sql("SELECT COUNT(*) FROM orders;")
+@pytest.fixture
+def reference_db(tmp_path):
+    """Self-contained reference data; no local production database required."""
+    path = tmp_path / "reference.db"
+    conn = sqlite3.connect(path)
+    try:
+        conn.execute("CREATE TABLE orders (order_id INTEGER PRIMARY KEY)")
+        conn.executemany("INSERT INTO orders VALUES (?)", [(1,), (2,), (3,)])
+        conn.commit()
+    finally:
+        conn.close()
+    return path
+
+
+def test_run_reference_sql(reference_db):
+    res = run_reference_sql("SELECT COUNT(*) FROM orders;", db_path=reference_db)
     assert len(res) == 1
-    assert res[0][0] == 99441
+    assert res[0][0] == 3
 
     res_empty = run_reference_sql(None)
     assert res_empty == []
@@ -48,13 +64,14 @@ def test_check_citation_validity():
 
 
 @patch("eval.runner.answer_question")
-def test_run_evaluation_mocked(mock_answer, tmp_path, monkeypatch):
+def test_run_evaluation_mocked(mock_answer, tmp_path, monkeypatch, reference_db):
+    monkeypatch.setattr("eval.runner.run_reference_sql", partial(run_reference_sql, db_path=reference_db))
     # Mock answer_question to return mock result
     mock_answer.return_value = {
-        "answer": "There are 99441 orders in the database.",
+        "answer": "There are 3 orders in the database.",
         "route": "data",
         "sql": "SELECT COUNT(*) FROM orders LIMIT 50;",
-        "rows_preview": [{"count": 99441}],
+        "rows_preview": [{"count": 3}],
         "sources": [],
     }
 

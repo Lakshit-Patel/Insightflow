@@ -13,7 +13,7 @@ load_dotenv(dotenv_path=PROJECT_ROOT / ".env")
 # API Configuration
 GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-GEMINI_EMBEDDING_MODEL: str = os.getenv("GEMINI_EMBEDDING_MODEL", "text-embedding-004")
+GEMINI_EMBEDDING_MODEL: str = os.getenv("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
 
 # Paths
 DATABASE_PATH: Path = PROJECT_ROOT / os.getenv("DATABASE_PATH", "insightflow.db")
